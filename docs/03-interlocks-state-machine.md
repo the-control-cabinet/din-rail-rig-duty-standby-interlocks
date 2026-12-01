@@ -1,4 +1,4 @@
-# 03 Interlocks and state machine (#9)
+# 03 Interlocks and state machine
 
 [← Back to README](../README.md)
 

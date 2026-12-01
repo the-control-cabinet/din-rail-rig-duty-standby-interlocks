@@ -1,4 +1,4 @@
-# 02 Duty/standby sequence (#7)
+# 02 Duty/standby sequence
 
 [← Back to README](../README.md)
 
