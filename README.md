@@ -11,6 +11,8 @@
 > - **Duty/standby:** lead/lag rotation by run hours or weekly, failover on a proving failure, alarms, and a manual override.
 > - **Interlocks:** a pump state machine (OFF → START → PROVING → RUN → FAULT/LOCKOUT) with permissives (low-level dry-run protection, hand/off/auto), proving within a time window, and a latched lockout with a reset.
 > - **Why it matters:** the same interlock thinking guards the OpenTherm changeover on the real boiler.
+>
+> **Where it stands (9 Dec 2026):** in progress: enclosure row 1 built (24 V PSU, MCB, Trend IQ411), pumps, tank and probes in hand; flow proving and the low-level float to add; duty/standby state machine designed, tests T1-T5 to run.
 
 **Portfolio position:** Automation level · plant sequences. Re-implemented in: [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning) · [PLC (IEC 61131-3)](https://github.com/the-control-cabinet/plc-reimplementation-iec61131). Rig companions: [PID rig exercise](https://github.com/the-control-cabinet/pid-anti-hunt-control-rig) · [Trend IQ411](https://github.com/the-control-cabinet/trend-iq411-commissioning). Applied later in: [OpenTherm changeover interlock](https://github.com/the-control-cabinet/opentherm-boiler-control-esphome)
 

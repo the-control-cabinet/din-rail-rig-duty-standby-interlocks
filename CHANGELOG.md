@@ -1,5 +1,8 @@
 # Changelog
 
+## [0.1.3] - 2026-12-09 (batch 34, repo review)
+- README: dated "Where it stands (9 Dec 2026)" line added.
+
 ## [0.1.2] - 2026-12-01 (batch 22)
 - README: status moved from the title to the status badge; portfolio numbering replaced by the programme steps (A-F) and levels; portfolio badge links to the account page.
 
